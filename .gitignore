@@ -1,0 +1,42 @@
+
+# Dependencies
+**/node_modules/
+
+# Build output
+**/dist/
+**/build/
+**/.remotion/
+
+# Rendered videos
+remotion-video/out/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+
+# Local AI assistant configuration
+**/.agents/
+**/.claude/
+
+# Temporary accidental files
+/remotion-video/(
+/remotion-video/{
+
+# Remotion starter-template media (kept locally, not uploaded)
+ /remotion-video/demo.gif
+/remotion-video/public/phone.mp4
+/remotion-video/public/tablet.mp4
+
+/remotion-video/demo.gif
